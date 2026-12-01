@@ -36,3 +36,19 @@ Three memories, a first set of 5–8 symbols, and one working rule linking words
 - Who interprets: me, the system, or the viewers?
 
 **Working title options:** _A Lexicon of Remembered Things_ · _Foreign Words for Home_ · _What Remains_
+
+24.11.26 - Research (continued)
+[Ancient Roots of the Symbol | symbolreader](https://symbolreader.net/2020/03/06/ancient-roots-of-the-symbol/)
+### Main takeaways
+
+1. **A symbol started as a physical object broken in two.** Each party kept one half, and putting the halves back together proved the bond. "Symbol" literally comes from "putting together."
+2. **A symbol holds both absence and wholeness.** One half always points to the missing other half, which creates a desire to complete it.
+3. **Symbols build community.** Shared tokens and passwords marked who belonged to a group.
+4. **Symbols need interpretation.** Ancient omens were enigmas that people had to read, and readings could differ.
+5. **Symbols are meetings.** The word also meant a chance encounter and the place where rivers flow together.
+### Inspo for my project?
+
+- **core concept:** a memory and its symbol are two halves of one thing. Your text → symbol translation _is_ the act of splitting, and the viewer's reading is the reassembly.
+- **mechanic:** generate each symbol, break it along an irregular edge (shaped by the text's data), and let viewers drag halves together to reveal the full memory.
+- **A reason for the group setting:** memories from different people can partly fit together when they share words or symbols, so the gallery shows hidden connections between people, like a shared password or a meeting of rivers.
+- **A frame for interpretation:** since symbols were always meant to be interpreted, it makes sense that different people (or different rule sets) read the same memory differently. That's part of the work, not a flaw.
