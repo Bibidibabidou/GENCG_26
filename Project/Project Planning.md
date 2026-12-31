@@ -17,10 +17,10 @@
 |           |                                                      |                                                                                                                    |                                                                                |
 
 ### Week 1: Development
-- [ ] Resolve essential project tasks.
-- [ ] Catch up on important journal documentation.
+- [x] Resolve essential project tasks.
+- [x] Catch up on important journal documentation.
 
 ### Week 2: Completion
-- [ ] Finalise and test the project.
-- [ ] Review and complete the journal.
-- [ ] Prepare and rehearse the presentation.
+- [x] Finalise and test the project.
+- [x] Review and complete the journal.
+- [x] Prepare and rehearse the presentation.

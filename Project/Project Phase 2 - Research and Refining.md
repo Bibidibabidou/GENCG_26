@@ -1,4 +1,4 @@
-Project pitch v.1 
+Project pitch v.1 -> conceptual project
 ## A Lexicon of Remembered Things
 
 _Turning written memories into a generative visual language_
