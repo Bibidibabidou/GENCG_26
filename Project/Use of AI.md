@@ -1,0 +1,1 @@
+I used Claude (Anthropic) during this module, mainly for quick p5.js iterations testing and my final project. It also helped me summarise my research and build the gallery website. 
