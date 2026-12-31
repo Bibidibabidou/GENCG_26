@@ -50,5 +50,6 @@ Three memories, each rebuilt from a photograph as moving text in p5.js. A memory
 - [[Project/Project P5.js research|p5.js tests]]
 - [[Project/Project Coaching & Feedback|Coaching & feedback]]
 - [[Project/Project Planning|Planning]]
+- [[Project/Final Project - Retold|Final project – Retold]]
 
 %% Add once written: Use of AI, Final reflection %%
