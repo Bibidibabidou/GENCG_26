@@ -52,3 +52,13 @@ Three memories, a first set of 5–8 symbols, and one working rule linking words
 - **mechanic:** generate each symbol, break it along an irregular edge (shaped by the text's data), and let viewers drag halves together to reveal the full memory.
 - **A reason for the group setting:** memories from different people can partly fit together when they share words or symbols, so the gallery shows hidden connections between people, like a shared password or a meeting of rivers.
 - **A frame for interpretation:** since symbols were always meant to be interpreted, it makes sense that different people (or different rule sets) read the same memory differently. That's part of the work, not a flaw.
+
+
+The photos I choose for my final project:
+there was no particular way of choosing, I was looking though what I had and looked at places with different vibes and colors.
+
+![[first-snow-source.jpg]]
+
+![[cicadas-source.jpg]]
+
+![[marigolds-source.jpg]]
