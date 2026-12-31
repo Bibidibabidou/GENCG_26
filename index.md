@@ -46,6 +46,7 @@ Three memories, each rebuilt from a photograph as moving text in p5.js. A memory
 - [Live gallery](https://bibidibabidou.github.io/retold/)
 - [[Project/Project Phase 1 - Brainstorm & Reference Research|Phase 1 – Brainstorm & reference research]]
 - [[Project/Project Phase 2 - Research and Refining|Phase 2 – Research & refining]]
+- [[Project/Project Phase 3 - Intentions, Process & Reflection|Phase 3 – Intentions, process & reflection]]
 - [[Project/Project P5.js research|p5.js tests]]
 - [[Project/Project Coaching & Feedback|Coaching & feedback]]
 - [[Project/Project Planning|Planning]]
