@@ -7,15 +7,15 @@ tags:
 
 # Welcome
 
-This is my working journal for **Generative Computer Graphics** (HSLU, gencg_h2601, autumn 2026). It records what I tried each week, what I looked at, how my systems work, and what I learnt — including the attempts that did not work. It ends with my final project, **Retold**.
+This is my working journal for **Generative Computer Graphics** (HSLU, gencg_h2601, autumn 2026). It records what I tried each week, what I looked at, how my systems work, and what I learnt, including the attempts that did not work. It ends with my final project, **Retold**.
 
-— Anissah Quraishi
+Anissah Quraishi
 
 ## How this journal is organised
 
 The journal has two parts:
 
-1. **Weeks**: one entry per course session. Each entry follows the same four parts the course asks for:
+1. **Weeks**: 
 	- **Exploration & experimentation**: what I made, with sketches, screenshots and links to the code
 	- **Influences & references**: artists, works and tutorials that shaped the work
 	- **Algorithmic thinking**: the rules of the system, often as a diagram
@@ -24,25 +24,20 @@ The journal has two parts:
 
 ## How to read it
 
-- **Short on time?** Open the [live gallery](https://bibidibabidou.github.io/retold/) first, then read the project pages in order.
-- **Following the whole course?** Read the weeks from top to bottom. Each one builds on the one before, and several weekly exercises led directly into the final project.
-- **Use of AI:** the course allows different AI modes per session (Human, Explain, Collaborate, Open). Each entry says which mode applied and what AI contributed, so my own decisions stay visible.
-- **Dates:** each page shows the date of the session it belongs to. Where I wrote a page up later, I say so at the top of the page.
-- **Links:** sketches open in the p5.js web editor. Images are my own unless a credit is given.
+- To see the final project: Open the [live gallery](https://bibidibabidou.github.io/retold/) first, then read the project pages in order.
+- **For course input/exercises: Read the entries in "weeks"
+- **Use of AI:** Disclaimer, how I used AI
 
 ## Weeks
 
-- [[weeks/w01 - Instructions & Systems/index|Week 01 – Instructions & Systems]]
-- [[weeks/w02 - Repetition & Variation/index|Week 02 – Repetition & Variation]]
-- [[weeks/w03 - Change Over Time/journal|Week 03 – Change Over Time]]
-- [[weeks/w04 - Behaviour & Agency/journal|Week 04 – Behaviour & Agency]]
+- [[weeks/W1 and W2/index|Week 01 & 02 – Instructions & Systems, Repetition & Variation]]
+- [[weeks/W3 - Change Over Time/journal|Week 03 – Change Over Time]]
+- [[weeks/W4 - Behaviour & Agency/journal|Week 04 – Behaviour & Agency]]
+- [[weeks/w05 - Parameter Spaces/journal|Week 05 – Parameter Spaces]]
+- [[weeks/w06 - Images as Data/journal|Week 06 – Images as Data]]
+- [[weeks/w07 - Generative Media/journal|Week 07 – Generative Media]]
+- [[weeks/w08 - Hybrid Pipelines/journal|Week 08 – Hybrid Pipelines]]
 
-%% Add weeks 05–08 here once their pages exist:
-- Week 05 – Parameter Spaces
-- Week 06 – Images as Data
-- Week 07 – Generative Media
-- Week 08 – Hybrid Pipelines
-%%
 
 ## Final project: Retold
 

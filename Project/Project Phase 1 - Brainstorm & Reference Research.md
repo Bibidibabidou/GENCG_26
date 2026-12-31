@@ -1,8 +1,6 @@
 Braindump
 -> This page is to dump any ideas/ visual inspiration I find.
 
-
-
 ![[Zarina - Home is a Foreign Place - The Metropolitan Museum of Art.jpg]]
  Zarina Hashmi - home is a foreign place
  
@@ -13,7 +11,6 @@ Braindump
  - Woodcut Carving & Subtraction
  - Handmade & Organic Paper
  - Intaglio & Viscosity Printing
- 
  
  
 Who is Zarina ?
@@ -109,3 +106,4 @@ Style/Medium:
 
 ![[Pasted image 20261201155525.png]]
 https://www.instagram.com/reel/DgZTYmzB4i-/?hvrq=MTllY2E2eDR6eng3Mg%3D%3D
+->idea: animated pixel art/ using elements in animation rather than flat colors or purely 3D
